@@ -1,0 +1,12 @@
+# the protocol
+mne>=1.6
+numpy>=1.24
+scipy>=1.10
+python-picard>=0.4
+mne-icalabel>=0.7
+eeglabio>=0.1.4
+threadpoolctl>=3.1
+matplotlib>=3.7
+# the metrics that fit a mixed model (python -m autoprotocol.metrics --metric lmm)
+statsmodels>=0.14
+pandas>=2.0

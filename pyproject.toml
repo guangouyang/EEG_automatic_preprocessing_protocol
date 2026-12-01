@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autoprotocol"
+version = "0.1.0"
+description = "Automatic EEG preprocessing: filtering, problematic electrodes, transient artifacts, ICA with ICLabel, without any decision by hand"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Guang Ouyang" }]
+dependencies = [
+    "mne>=1.6",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "python-picard>=0.4",
+    "mne-icalabel>=0.7",
+    "eeglabio>=0.1.4",
+    "threadpoolctl>=3.1",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+metrics = ["statsmodels>=0.14", "pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/guangouyang/EEG_automatic_preprocessing_protocol"
+PreviousProtocol = "https://doi.org/10.1016/j.xpro.2025.103682"
+
+[tool.setuptools]
+packages = ["autoprotocol"]

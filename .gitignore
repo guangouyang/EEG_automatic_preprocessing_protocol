@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.tmp.*
+# data and results are not part of the repository
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+cleaned/
+qc/
+figures/
